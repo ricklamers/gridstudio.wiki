@@ -4,7 +4,7 @@ Welcome to Grid's documentation. Here you can find:
 *  An [introduction](#introduction) to Grid
 *  A list of [supported functions](Supported-functions)
 
-![icons8-slack-48](https://scontent-ams4-1.xx.fbcdn.net/v/t1.0-9/54518326_2101902626573999_5040021534899437568_o.png) Looking to join our Slack community? Sign up [here](https://join.slack.com/t/grid-community/shared_invite/enQtNDA2OTkyMTg0OTI5LTE5OThjZDE3NWZjYTllMDIxMDQzYTRlNDhlOGRiMTY0MjQ5ZmEzOTQ2YTEwNDI3MzFiMmFiYzVmMTk1ZmIyMGM).
+![icons8-slack-48](https://scontent-ams4-1.xx.fbcdn.net/v/t1.0-9/54518326_2101902626573999_5040021534899437568_o.png?_nc_cat=104&_nc_oc=AQl1E1Up3Oisrf0cIit8VJpMMMBHn62k1yx2nDz6_ZHZAOx1m-zRKc1zZY3WQj1ksTs&_nc_ht=scontent-ams4-1.xx&oh=622670aa9c6d951ecd2efdbad8ab0dd8&oe=5DA32600) Looking to join our Slack community? Sign up [here](https://join.slack.com/t/grid-community/shared_invite/enQtNDA2OTkyMTg0OTI5LTE5OThjZDE3NWZjYTllMDIxMDQzYTRlNDhlOGRiMTY0MjQ5ZmEzOTQ2YTEwNDI3MzFiMmFiYzVmMTk1ZmIyMGM).
 
 ### Word of caution
 Grid is currently in Alpha. This means that **you should expect bugs, crashes and no security guarantees**. Data you upload to Grid is stored on the server which currently does not guarantee isolation from other users. All data uploaded is in theory isolated to your Docker environment and inaccesible by other users, however, at this time bugs in the implementation could mean that other users are able to access your data. Use of the Alpha version of Grid is at your own descretion.

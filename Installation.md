@@ -6,16 +6,15 @@ Installing Grid studio locally is very simple:
 
 git clone https://github.com/ricklamers/gridstudio
 
-2. Run the bash script (on Windows run.bat) with this command:
+2. Run the bash script (on Windows use e.g. Git Bash) with this command:
 
 cd gridstudio && ./run.sh
 
 3. Go to http://127.0.0.1:8080 in your browser
 ```
 
-[Docker install](https://docs.docker.com/install/)
+[Git Bash for Windows](https://gitforwindows.org/) - [Docker install](https://docs.docker.com/install/)
 
-Note: on Windows make sure Docker has access to the volume on which you have cloned the repository.
 Note: if you run into issues feel free to open a issue on GitHub, I'll try to assist/fix as quickly as possible.
 Note: on Linux you might need to run (for step 2):
 

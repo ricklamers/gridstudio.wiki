@@ -10,7 +10,7 @@ git clone https://github.com/ricklamers/gridstudio
 
 cd gridstudio && ./run.sh
 
-3. Go to http://127.0.0.1:8080 in your browser
+3. Go to http://127.0.0.1:8080 in your browser **(username: admin password: admin)**
 ```
 
 [Git Bash for Windows](https://gitforwindows.org/) - [Docker install](https://docs.docker.com/install/)

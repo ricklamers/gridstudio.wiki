@@ -1,6 +1,5 @@
 Welcome to Grid's documentation. Here you can find:
 
-*  [Getting started](getting-started)
 *  An [introduction](#introduction) to Grid
 *  A list of [supported functions](Supported-functions)
 

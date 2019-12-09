@@ -4,7 +4,7 @@ Welcome to Grid's documentation. Here you can find:
 *  An [introduction](#introduction) to Grid
 *  A list of [supported functions](Supported-functions)
 
-<img src='https://scontent-ams4-1.xx.fbcdn.net/v/t1.0-9/54518326_2101902626573999_5040021534899437568_o.png?_nc_cat=104&_nc_oc=AQl1E1Up3Oisrf0cIit8VJpMMMBHn62k1yx2nDz6_ZHZAOx1m-zRKc1zZY3WQj1ksTs&_nc_ht=scontent-ams4-1.xx&oh=622670aa9c6d951ecd2efdbad8ab0dd8&oe=5DA32600' width='50' /> Looking to join our Slack community? Sign up [here](https://join.slack.com/t/grid-community/shared_invite/enQtNDA2OTkyMTg0OTI5LTE5OThjZDE3NWZjYTllMDIxMDQzYTRlNDhlOGRiMTY0MjQ5ZmEzOTQ2YTEwNDI3MzFiMmFiYzVmMTk1ZmIyMGM).
+Looking to join our Slack community? Sign up [here](https://join.slack.com/t/grid-community/shared_invite/enQtNDA2OTkyMTg0OTI5LTE5OThjZDE3NWZjYTllMDIxMDQzYTRlNDhlOGRiMTY0MjQ5ZmEzOTQ2YTEwNDI3MzFiMmFiYzVmMTk1ZmIyMGM).
 
 ### Word of caution
 Grid is currently in Alpha. This means that **you should expect bugs, crashes and no security guarantees**.
